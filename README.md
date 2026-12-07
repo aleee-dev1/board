@@ -1,6 +1,6 @@
 # The Board — server edition
 
-A movie-style detective board: cork surface, draggable notes, Polaroid photos and red string. Everything is saved to a single SQLite database on disk, with images stored inside it as BLOBs. This branch runs the board from an Express server — use the `serverless` branch instead if you want a zero-setup static page.
+A movie-style detective board: cork surface, draggable notes, Polaroid photos and red string. Everything is saved to a single SQLite database on disk, with images stored inside it as BLOBs. This branch runs the board from an Express server.
 
 ## Run
 
@@ -64,7 +64,7 @@ public/
 data/           SQLite database (git-ignored)
 ```
 
-The frontend is plain classic scripts so the same `js/` modules are shared with the `serverless` branch, which must work when opened directly from disk (ES module imports would break that).
+The frontend is plain classic scripts so the same `js/` modules are shared with the serverless version, which must work when opened directly from disk (ES module imports would break that).
 
 ## Stack and storage
 
